@@ -1,1 +1,1 @@
-# Real-Time Public Health Alerting & Insights Platform
+# Real-Time Public Health Alerting Platform
