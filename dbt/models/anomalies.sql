@@ -1,0 +1,1 @@
+-- DBT model to detect anomalies
